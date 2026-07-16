@@ -1,0 +1,1 @@
+export const colorsArray = ["Червоний", "Синій", "Зелений"];
